@@ -508,6 +508,8 @@ def main():
     except Exception as e:
         st.error(f"Sidebar 錯誤: {e}")
         import traceback
+import utils.transport
+import utils.session
         st.code(traceback.format_exc())
         r, s = None, None
 
